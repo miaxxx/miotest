@@ -1,0 +1,26 @@
+{
+  "files": [
+    {
+      "id": "ce2958a2-ff87-4210-940b-c29f34570120",
+      "name": "Animation 1",
+      "duration": 3.0,
+      "loop": true,
+      "fps": 24.0,
+      "anims": {
+        "69c6028d-8d21-459d-bbeb-f950071c0ccf": "idleShape",
+        "1300e7d9-b1d6-44ba-aa81-1bee61913ae4": "moveShape"
+      }
+    },
+    {
+      "id": "c98502cd-f1a8-4a1c-998b-1ab4a2b7ce98",
+      "name": "Animation 2",
+      "duration": 3.0,
+      "loop": true,
+      "fps": 24.0,
+      "anims": {
+        "69c6028d-8d21-459d-bbeb-f950071c0ccf": "moveShape",
+        "1300e7d9-b1d6-44ba-aa81-1bee61913ae4": "fadeShape"
+      }
+    }
+  ]
+}

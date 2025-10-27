@@ -1,0 +1,18 @@
+[
+  {
+    "content": "修复 GeneratedAnim.ets 中的动画数据类型以符合 ArkTS",
+    "status": "done"
+  },
+  {
+    "content": "调整 ContentView.ets UI 组件与类型声明以消除 ArkTS 报错",
+    "status": "in_progress"
+  },
+  {
+    "content": "同步修正状态机 runtime 类型引用并移除 any",
+    "status": "pending"
+  },
+  {
+    "content": "执行 lint 或构建检查确认动画状态机可运行",
+    "status": "pending"
+  }
+]
